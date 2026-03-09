@@ -100,7 +100,7 @@ export default function HomePage() {
             { text: "Unsere Leistungen", href: "#services" }
           ]}
           buttonAnimation="blur-reveal"
-          imageSrc="http://img.b2bpic.net/free-photo/close-up-experienced-carpenter-his-younger-employee_329181-15693.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/close-up-experienced-carpenter-his-younger-employee_329181-15693.jpg?_wi=1"
           imageAlt="Unser Meister-Team in der Werkstatt"
           useInvertedBackground={true}
         />
@@ -218,7 +218,7 @@ export default function HomePage() {
               price: "Gasheizung → Wärmepumpe",
               rating: 5,
               reviewCount: "Neuanlage 2024",
-              imageSrc: "http://img.b2bpic.net/free-photo/abstract-minimal-background-with-floor_23-2149207724.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/abstract-minimal-background-with-floor_23-2149207724.jpg?_wi=1",
               imageAlt: "Moderne Wärmepumpenanlage"
             },
             {
@@ -228,7 +228,7 @@ export default function HomePage() {
               price: "Komplettumbau",
               rating: 5,
               reviewCount: "Projekt 2024",
-              imageSrc: "http://img.b2bpic.net/free-photo/still-life-soap-with-brush_23-2150829651.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/still-life-soap-with-brush_23-2150829651.jpg?_wi=1",
               imageAlt: "Modernes Designer-Badezimmer"
             },
             {
@@ -238,7 +238,7 @@ export default function HomePage() {
               price: "Heizung + Warmwasser",
               rating: 5,
               reviewCount: "Installation 2023",
-              imageSrc: "http://img.b2bpic.net/free-photo/view-water-tank-storage_23-2151748232.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/view-water-tank-storage_23-2151748232.jpg?_wi=1",
               imageAlt: "Solarthermie-Panels auf Hausdach"
             },
             {
@@ -248,7 +248,7 @@ export default function HomePage() {
               price: "Komplett-Ausstattung",
               rating: 5,
               reviewCount: "Projekt 2023",
-              imageSrc: "http://img.b2bpic.net/free-photo/modern-design-stone-building_23-2148252734.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/modern-design-stone-building_23-2148252734.jpg?_wi=1",
               imageAlt: "Neubauprojekt mit modernen Systemen"
             },
             {
@@ -258,7 +258,7 @@ export default function HomePage() {
               price: "Altersgerechte Umgestaltung",
               rating: 5,
               reviewCount: "Sanierung 2023",
-              imageSrc: "http://img.b2bpic.net/free-photo/irritated-wife-kitchen-because-disagreement-with-disabled-husband-wheelchair-disabled-paralyzed-handicapped-man-with-walking-disability-integrating-after-accident_482257-10627.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/irritated-wife-kitchen-because-disagreement-with-disabled-husband-wheelchair-disabled-paralyzed-handicapped-man-with-walking-disability-integrating-after-accident_482257-10627.jpg?_wi=1",
               imageAlt: "Barrierefreies Badezimmer"
             },
             {
@@ -268,7 +268,7 @@ export default function HomePage() {
               price: "Rohrleitungserneuerung",
               rating: 5,
               reviewCount: "Modernisierung 2024",
-              imageSrc: "http://img.b2bpic.net/free-photo/construction-site-with-metal-fence_23-2148254071.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/construction-site-with-metal-fence_23-2148254071.jpg?_wi=1",
               imageAlt: "Erneuerte Sanitärleitungen"
             }
           ]}
@@ -300,7 +300,7 @@ export default function HomePage() {
               quote: "Weinhold Haustechnik hat unsere alte Ölheizung durch eine moderne Wärmepumpe ersetzt. Alles lief reibungslos ab, und wir sparen jetzt deutlich bei den Heizkosten. Sehr kompetentes und freundliches Team!",
               name: "Thomas Müller",
               role: "Hausbesitzer, Reichenbach",
-              imageSrc: "http://img.b2bpic.net/free-photo/optimistic-cheerful-european-male-clenches-fists-with-triumph-celebrates-his-success-work-had-friendly-smile-dressed-white-shirt-poses-indoor-successful-businessman-gestures-indoor_176532-6514.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/optimistic-cheerful-european-male-clenches-fists-with-triumph-celebrates-his-success-work-had-friendly-smile-dressed-white-shirt-poses-indoor-successful-businessman-gestures-indoor_176532-6514.jpg?_wi=1",
               imageAlt: "Thomas Müller"
             },
             {
@@ -309,7 +309,7 @@ export default function HomePage() {
               quote: "Wir wollten unser Badezimmer komplett modernisieren. Das Team von Weinhold hat unsere Vorstellungen perfekt umgesetzt. Handwerklich einwandfrei, pünktlich und fair in der Kalkulation. Können wir nur empfehlen!",
               name: "Katrin & Stefan Hoffmann",
               role: "Bauherren, Görlitz",
-              imageSrc: "http://img.b2bpic.net/free-photo/helping-wife_1098-13520.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/helping-wife_1098-13520.jpg?_wi=1",
               imageAlt: "Katrin & Stefan Hoffmann"
             },
             {
@@ -318,7 +318,7 @@ export default function HomePage() {
               quote: "Bei einem Rohbruch haben wir sofort Weinhold Haustechnik angerufen. Sie sind kurzfristig gekommen und haben das Problem professionell gelöst. Schnell, kompetent und freundlich – genau das, was man sich wünscht.",
               name: "Petra Wagner",
               role: "Hausbesitzerin, Bautzen",
-              imageSrc: "http://img.b2bpic.net/free-photo/delicious-coffee-drunk-morning_1157-45388.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/delicious-coffee-drunk-morning_1157-45388.jpg?_wi=1",
               imageAlt: "Petra Wagner"
             },
             {
@@ -327,7 +327,7 @@ export default function HomePage() {
               quote: "Wir haben uns für eine Solarthermianlage entschieden und beraten lassen. Die Expertise und Beratung waren hervorragend. Installation war perfekt, und die Anlage läuft seit Monaten einwandfrei. Sehr zufrieden!",
               name: "Michael Richter",
               role: "Umweltbewusster Hausbesitzer, Löbau",
-              imageSrc: "http://img.b2bpic.net/free-photo/portrait-man-drinking-coffee-construction-side_329181-3771.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/portrait-man-drinking-coffee-construction-side_329181-3771.jpg?_wi=1",
               imageAlt: "Michael Richter"
             },
             {
@@ -336,7 +336,7 @@ export default function HomePage() {
               quote: "Für unser neues Mehrfamilienhaus haben wir Weinhold Haustechnik mit der Komplettausstattung betraut. Koordination, Qualität und Termintreue waren ausgezeichnet. Können sich unsere Mieter nur freuen!",
               name: "Bernd Krawczyk",
               role: "Investor & Bauträger, Niesky",
-              imageSrc: "http://img.b2bpic.net/free-photo/happy-builder-hardhat_1398-1726.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/happy-builder-hardhat_1398-1726.jpg?_wi=1",
               imageAlt: "Bernd Krawczyk"
             },
             {
@@ -345,7 +345,7 @@ export default function HomePage() {
               quote: "Wir wollten unser Badezimmer barrierefrei umbauen. Weinhold Haustechnik hat das mit großem Verständnis und Sorgfalt gemacht. Jetzt fühlen wir uns sicher und wohnen angenehm. Herzlichen Dank!",
               name: "Gerda & Klaus Seifert",
               role: "Senioren, Sohland am Rotstein",
-              imageSrc: "http://img.b2bpic.net/free-photo/paralysied-senior-wife-wheelchair-working-tablet-computer-showing-husband-her-project-sitting-kitchen-disabled-handicapped-old-elderly-person-using-modern-communication-online-internet-w_482257-10761.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/paralysied-senior-wife-wheelchair-working-tablet-computer-showing-husband-her-project-sitting-kitchen-disabled-handicapped-old-elderly-person-using-modern-communication-online-internet-w_482257-10761.jpg?_wi=1",
               imageAlt: "Gerda & Klaus Seifert"
             }
           ]}

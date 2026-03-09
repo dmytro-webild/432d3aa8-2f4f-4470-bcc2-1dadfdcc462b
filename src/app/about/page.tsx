@@ -46,7 +46,7 @@ export default function AboutPage() {
             { text: "Unsere Leistungen", href: "/" }
           ]}
           buttonAnimation="blur-reveal"
-          imageSrc="http://img.b2bpic.net/free-photo/close-up-experienced-carpenter-his-younger-employee_329181-15693.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/close-up-experienced-carpenter-his-younger-employee_329181-15693.jpg?_wi=2"
           imageAlt="Unser Meister-Team in der Werkstatt"
           useInvertedBackground={true}
         />
@@ -98,7 +98,7 @@ export default function AboutPage() {
               quote: "Weinhold Haustechnik hat unsere alte Ölheizung durch eine moderne Wärmepumpe ersetzt. Alles lief reibungslos ab, und wir sparen jetzt deutlich bei den Heizkosten. Sehr kompetentes und freundliches Team!",
               name: "Thomas Müller",
               role: "Hausbesitzer, Reichenbach",
-              imageSrc: "http://img.b2bpic.net/free-photo/optimistic-cheerful-european-male-clenches-fists-with-triumph-celebrates-his-success-work-had-friendly-smile-dressed-white-shirt-poses-indoor-successful-businessman-gestures-indoor_176532-6514.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/optimistic-cheerful-european-male-clenches-fists-with-triumph-celebrates-his-success-work-had-friendly-smile-dressed-white-shirt-poses-indoor-successful-businessman-gestures-indoor_176532-6514.jpg?_wi=2",
               imageAlt: "Thomas Müller"
             },
             {
@@ -107,7 +107,7 @@ export default function AboutPage() {
               quote: "Wir wollten unser Badezimmer komplett modernisieren. Das Team von Weinhold hat unsere Vorstellungen perfekt umgesetzt. Handwerklich einwandfrei, pünktlich und fair in der Kalkulation. Können wir nur empfehlen!",
               name: "Katrin & Stefan Hoffmann",
               role: "Bauherren, Görlitz",
-              imageSrc: "http://img.b2bpic.net/free-photo/helping-wife_1098-13520.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/helping-wife_1098-13520.jpg?_wi=2",
               imageAlt: "Katrin & Stefan Hoffmann"
             },
             {
@@ -116,7 +116,7 @@ export default function AboutPage() {
               quote: "Bei einem Rohbruch haben wir sofort Weinhold Haustechnik angerufen. Sie sind kurzfristig gekommen und haben das Problem professionell gelöst. Schnell, kompetent und freundlich – genau das, was man sich wünscht.",
               name: "Petra Wagner",
               role: "Hausbesitzerin, Bautzen",
-              imageSrc: "http://img.b2bpic.net/free-photo/delicious-coffee-drunk-morning_1157-45388.jpg",
+              imageSrc: "http://img.b2bpic.net/free-photo/delicious-coffee-drunk-morning_1157-45388.jpg?_wi=2",
               imageAlt: "Petra Wagner"
             }
           ]}
